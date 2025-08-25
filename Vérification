@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon site GitHub Pages</title>
+</head>
+<body>
+    <h1>Bienvenue sur mon site</h1>
+    <p>Ceci est une page hébergée gratuitement grâce à GitHub Pages.</p>
+
+    <h2>Section de test</h2>
+    <p>Vous pouvez mettre ici vos informations, liens, ou intégrer des scripts de paiement légalement autorisés.</p>
+
+    <footer>
+        <p>&copy; 2025 - Mon site GitHub</p>
+    </footer>
+</body>
+</html>
